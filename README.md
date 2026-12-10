@@ -17,7 +17,7 @@
 <!--
 [![Youtube Badge](https://img.shields.io/badge/-YouTube-ff0000?style=flat-square&labelColor=ff0000&logo=youtube&logoColor=white&link=https://studio.youtube.com/channel/UCrNM1nr2nw0lSqMD10m6rLw)](#)
 -->
-Sou desenvolvedor Full Stack em Natal/RN e CEO da [NatalCode](https://natalcode.com.br/), onde criamos sites e sistemas web sob medida para profissionais e empresas.
+Sou desenvolvedor Full Stack em Natal/RN e fundador da [NatalCode](https://natalcode.com.br/), onde criamos sites e sistemas web sob medida para profissionais e empresas.
 
 Gosto de conduzir cada projeto de ponta a ponta: entender o problema, desenhar a solução, escrever o código e acompanhar depois que ele vai ao ar. Meu foco é entregar sistemas rápidos, fáceis de manter e que crescem junto com o negócio do cliente.
 
