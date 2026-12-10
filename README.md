@@ -17,11 +17,11 @@
 <!--
 [![Youtube Badge](https://img.shields.io/badge/-YouTube-ff0000?style=flat-square&labelColor=ff0000&logo=youtube&logoColor=white&link=https://studio.youtube.com/channel/UCrNM1nr2nw0lSqMD10m6rLw)](#)
 -->
-Sou desenvolvedor Full Stack em Natal/RN e fundador da [NatalCode](https://natalcode.com.br/), onde criamos sites e sistemas web sob medida para profissionais e empresas.
+I'm a Full Stack developer based in Natal, Brazil, and the founder of [NatalCode](https://natalcode.com.br/), where we build custom websites and web systems for professionals and businesses.
 
-Gosto de conduzir cada projeto de ponta a ponta: entender o problema, desenhar a solução, escrever o código e acompanhar depois que ele vai ao ar. Meu foco é entregar sistemas rápidos, fáceis de manter e que crescem junto com o negócio do cliente.
+I like to own each project end to end: understanding the problem, designing the solution, writing the code and staying involved after it goes live. My focus is on delivering systems that are fast, easy to maintain and able to grow with the client's business.
 
-Na NatalCode, meu trabalho vai além do código: organizo tecnologia, processos e pessoas para que cada projeto saia no prazo e resolva um problema de verdade.
+At NatalCode, my work goes beyond code: I bring technology, processes and people together so that every project ships on time and solves a real problem.
 
 > Ideia boa merece código bem feito.
 
