@@ -36,7 +36,7 @@ At NatalCode, my work goes beyond code: I bring technology, processes and people
 - **CMS:** WordPress and Joomla
 - **Tools:** Git and GitHub, PhpStorm, VS Code and WSL2
 - **I also code in:** R, C and Java
-- **...
+- ...
 
 <!--Posicionamento
 
