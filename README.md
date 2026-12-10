@@ -16,9 +16,15 @@
 <!--
 [![Youtube Badge](https://img.shields.io/badge/-YouTube-ff0000?style=flat-square&labelColor=ff0000&logo=youtube&logoColor=white&link=https://studio.youtube.com/channel/UCrNM1nr2nw0lSqMD10m6rLw)](#)
 -->
-Lúcio Lemos é desenvolvedor Full Stack e CEO da NatalCode, atuando na concepção, estruturação e entrega de soluções digitais orientadas à performance, escalabilidade e geração de valor para o negócio. Sua atuação integra visão estratégica e domínio técnico, o que lhe permite conduzir projetos de ponta a ponta — do conceito à implementação — com consistência, governança e foco em resultados mensuráveis.
+Sou desenvolvedor Full Stack em Natal/RN e CEO da [NatalCode](https://natalcode.com.br/), onde criamos sites e sistemas web sob medida para profissionais e empresas.
 
-À frente da NatalCode, lidera a transformação de demandas em sistemas estruturados, funcionais e evolutivos. Seu papel vai além do desenvolvimento: envolve organizar, integrar e orquestrar tecnologias, processos e pessoas para viabilizar soluções robustas, sustentáveis e plenamente alinhadas aos objetivos estratégicos de cada cliente. O resultado são plataformas que não apenas operam com eficiência, mas performam de forma contínua, evoluem com o negócio e sustentam seu crescimento ao longo do tempo.
+Gosto de conduzir cada projeto de ponta a ponta: entender o problema, desenhar a solução, escrever o código e acompanhar depois que ele vai ao ar. Meu foco é entregar sistemas rápidos, fáceis de manter e que crescem junto com o negócio do cliente.
+
+Na NatalCode, meu trabalho vai além do código: organizo tecnologia, processos e pessoas para que cada projeto saia no prazo e resolva um problema de verdade.
+
+> Ideia boa merece código bem feito.
+
+🌐 [luciolemos.com](https://luciolemos.com/)
 <!--
 Opero de forma fluida entre ambientes Linux e Windows, selecionando as melhores abordagens conforme o contexto técnico e estratégico de cada projeto. Trabalho com um ecossistema robusto de ferramentas profissionais, incluindo IDEs como PhpStorm, e editores ágeis como VS Code, garantindo eficiência e precisão em todas as etapas do desenvolvimento.
 
