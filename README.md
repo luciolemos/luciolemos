@@ -27,15 +27,15 @@ At NatalCode, my work goes beyond code: I bring technology, processes and people
 
 🌐 [luciolemos.com](https://luciolemos.com/)
 
-## Com o que trabalho
+## What I work with
 
-- **Back-end:** PHP (Laravel, Symfony, Slim), Python, APIs REST e GraphQL
-- **Front-end:** HTML, CSS, JavaScript, Bootstrap, Vue e React
-- **Dados:** bancos SQL e NoSQL
-- **Infraestrutura:** Linux, Apache, Docker, AWS, GCP e CI/CD com GitHub Actions
-- **CMS:** WordPress e Joomla
-- **Ferramentas:** Git e GitHub, PhpStorm, VS Code e WSL2
-- **Também programo em:** R, C e Java
+- **Back end:** PHP (Laravel, Symfony, Slim), Python, REST and GraphQL APIs
+- **Front end:** HTML, CSS, JavaScript, Bootstrap, Vue and React
+- **Data:** SQL and NoSQL databases
+- **Infrastructure:** Linux, Apache, Docker, AWS, GCP and CI/CD with GitHub Actions
+- **CMS:** WordPress and Joomla
+- **Tools:** Git and GitHub, PhpStorm, VS Code and WSL2
+- **I also code in:** R, C and Java
 
 <!--Posicionamento
 
