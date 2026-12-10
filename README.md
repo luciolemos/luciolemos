@@ -23,7 +23,7 @@ I like to own each project end to end: understanding the problem, designing the 
 
 At NatalCode, my work goes beyond code: I bring technology, processes and people together so that every project ships on time and solves a real problem.
 
-> Ideia boa merece código bem feito.
+> Good ideas deserve well-written code.
 
 🌐 [luciolemos.com](https://luciolemos.com/)
 
