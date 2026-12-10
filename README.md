@@ -1,4 +1,4 @@
-# Hi there
+# Hi there!
 <p align="left">
 <a href="https://luciolemos.com/"><img src="https://img.shields.io/badge/luciolemos.com-14161F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjEwIDEyIDQ4IDQwIj48cGF0aCBkPSJNMTUgMTZWNDdIMjRNMzMgMTZWNDdINDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI2LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjUwLjUiIGN5PSI0NyIgcj0iNC4yNSIgZmlsbD0iI0ZGQjYzNSIvPjwvc3ZnPg%3D%3D" alt="luciolemos.com"></a>
 <a href="https://natalcode.com.br/portfolio"><img src="https://img.shields.io/badge/NatalCode-1D5FE2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQuNiAxMS4xIDU0LjggNDEuOCI%2BPHBhdGggZD0iTTIyIDE1IDguNSAzMiAyMiA0OU00MiAxNSA1NS41IDMyIDQyIDQ5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNy41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSI5IiBmaWxsPSIjRkZCNjM1Ii8%2BPC9zdmc%2B" alt="NatalCode"></a>
